@@ -1,27 +1,26 @@
-# Atlas 3D Real Anatomy
+# Atlas 3D — Real Human Anatomy
 
-Web 3D human anatomy atlas using real segmented anatomical meshes, not primitive substitute geometry.
+Built from the supplied `atlas3d-real-model-viewer-v2` React + Three.js viewer, now bundled with real segmented anatomical meshes.
 
 ## Data
 
 - 2,821 structures across skeletal, joints/ligaments, muscular, cardiovascular, nervous, lymphatic, and visceral systems.
-- Models: `models/skeletal.glb`, `models/muscular.glb`, `models/cardiovascular.glb`, `models/nervous.glb`, `models/visceral.glb`, `models/lymphatic.glb`, `models/joints.glb`.
-- Structure metadata: `data/structures.json`.
-- Provenance and licences: see `NOTICE.md` and the in-app About screen.
+- Models: `models/*.glb` (Draco-compressed segmented meshes).
+- Structure metadata: `data/structures.json` (names, Latin names, regions, definitions, bounding boxes).
+- Provenance and licences: see `NOTICE.md`.
 
-## Working features
+## Features
 
-- Full-body orbit view with Anterior, Posterior, and Lateral preset buttons.
-- System layers, layer peel, fascia toggle, dissection mode, undo/restore.
-- Search and browse by system/region.
-- Individual structure selection, study-alone, isolate, focus camera.
-- Organ groups and inside view for supported organs.
-- Muscle attachment data where available in the dataset.
+- Full-body Anterior / Posterior / Lateral views.
+- System layer toggles, peel-layer dissection with undo/restore.
+- Click any bone, muscle, nerve, vessel or organ to inspect it.
+- Search all 2,821 structures; isolate, dissect away, focus camera.
+- Import your own segmented GLB/GLTF model.
 
 ## Known missing assets
 
-- No separate realistic skin mesh is bundled in this dataset; dissection begins from fascia/muscle layers.
-- No separate female full-body model is bundled in this dataset.
-- Kidney organ and inner-ear meshes were removed for non-commercial licence reasons; related vessels/ossicles remain where licensed.
+- No separate realistic skin mesh in this dataset.
+- No separate female full-body model in this dataset.
+- Kidney organ and inner-ear meshes removed for non-commercial licence reasons.
 
-These gaps are reported, not replaced with fabricated geometry.
+Missing anatomy is reported, never replaced with fabricated geometry.
